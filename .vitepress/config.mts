@@ -2,7 +2,7 @@ import { defineConfig } from "vitepress";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  base: "/fe-interview-site/",
+  base: "/agent/",
   title: "Agent 开发面试总结",
   description: "前端、Python、Agent 三个方向的面试知识点总结",
   themeConfig: {
@@ -63,7 +63,7 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: "github", link: "https://github.com/ilcherry/fe-interview-site" },
+      { icon: "github", link: "https://github.com/ilcherry/agent" },
     ],
   },
 });

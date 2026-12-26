@@ -1,5 +1,5 @@
 {
-  "name": "fe-interview-site",
+  "name": "agent",
   "version": "0.0.1",
   "scripts": {
     "dev": "vitepress dev --port=3002",

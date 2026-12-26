@@ -1,4 +1,4 @@
-name: Deploy fe-interview Site
+name: Deploy Agent Site
 
 on: [push]
 
