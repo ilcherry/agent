@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as n,ae as t}from"./chunks/framework.DRC4R4Ij.js";const o=JSON.parse('{"title":"FastAPI 框架","description":"","frontmatter":{},"headers":[],"relativePath":"FastAPI.md","filePath":"FastAPI.md"}'),h={name:"FastAPI.md"};function l(e,s,k,p,d,r){return n(),a("div",null,s[0]||(s[0]=[t("",100)]))}const g=i(h,[["render",l]]);export{o as __pageData,g as default};

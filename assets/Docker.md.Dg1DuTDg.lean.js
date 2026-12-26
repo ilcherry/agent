@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as e,ae as n}from"./chunks/framework.DRC4R4Ij.js";const c=JSON.parse('{"title":"Docker","description":"","frontmatter":{},"headers":[],"relativePath":"Docker.md","filePath":"Docker.md"}'),t={name:"Docker.md"};function l(h,s,k,d,p,o){return e(),a("div",null,s[0]||(s[0]=[n("",35)]))}const g=i(t,[["render",l]]);export{c as __pageData,g as default};
