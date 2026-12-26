@@ -1,1 +1,0 @@
-import{_ as o,c as e,o as l,ae as r}from"./chunks/framework.DRC4R4Ij.js";const u=JSON.parse('{"title":"大模型基础","description":"","frontmatter":{},"headers":[],"relativePath":"大模型基础.md","filePath":"大模型基础.md"}'),i={name:"大模型基础.md"};function a(n,t,s,d,c,g){return l(),e("div",null,t[0]||(t[0]=[r("",39)]))}const m=o(i,[["render",a]]);export{u as __pageData,m as default};

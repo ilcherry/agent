@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as n,ae as l}from"./chunks/framework.kpJOSOk9.js";const o=JSON.parse('{"title":"Python 基础","description":"","frontmatter":{},"headers":[],"relativePath":"Python 基础.md","filePath":"Python 基础.md"}'),h={name:"Python 基础.md"};function t(e,s,k,p,d,r){return n(),a("div",null,s[0]||(s[0]=[l("",97)]))}const c=i(h,[["render",t]]);export{o as __pageData,c as default};

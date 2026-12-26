@@ -1,1 +1,0 @@
-import{_ as i,c as a,o as h,ae as n}from"./chunks/framework.DRC4R4Ij.js";const g=JSON.parse('{"title":"算法题","description":"","frontmatter":{},"headers":[],"relativePath":"算法题.md","filePath":"算法题.md"}'),k={name:"算法题.md"};function l(p,s,t,E,e,r){return h(),a("div",null,s[0]||(s[0]=[n("",111)]))}const y=i(k,[["render",l]]);export{g as __pageData,y as default};

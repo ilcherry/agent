@@ -1,1 +1,0 @@
-import{_ as o,c as t,o as d,ae as e}from"./chunks/framework.DRC4R4Ij.js";const E=JSON.parse('{"title":"MySQL","description":"","frontmatter":{},"headers":[],"relativePath":"MySQL.md","filePath":"MySQL.md"}'),l={name:"MySQL.md"};function s(n,i,a,r,c,g){return d(),t("div",null,i[0]||(i[0]=[e("",40)]))}const k=o(l,[["render",s]]);export{E as __pageData,k as default};

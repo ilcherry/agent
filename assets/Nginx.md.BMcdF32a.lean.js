@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as n,ae as t}from"./chunks/framework.kpJOSOk9.js";const c=JSON.parse('{"title":"Nginx","description":"","frontmatter":{},"headers":[],"relativePath":"Nginx.md","filePath":"Nginx.md"}'),l={name:"Nginx.md"};function e(h,s,p,k,d,r){return n(),a("div",null,s[0]||(s[0]=[t("",54)]))}const E=i(l,[["render",e]]);export{c as __pageData,E as default};
