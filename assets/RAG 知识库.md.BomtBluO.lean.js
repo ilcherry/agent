@@ -1,1 +1,0 @@
-import{_ as t,c as o,o as l,ae as i}from"./chunks/framework.kpJOSOk9.js";const u=JSON.parse('{"title":"RAG 知识库","description":"","frontmatter":{},"headers":[],"relativePath":"RAG 知识库.md","filePath":"RAG 知识库.md"}'),r={name:"RAG 知识库.md"};function a(d,e,n,c,s,g){return l(),o("div",null,e[0]||(e[0]=[i("",37)]))}const k=t(r,[["render",a]]);export{u as __pageData,k as default};
