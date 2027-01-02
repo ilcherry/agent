@@ -2,6 +2,117 @@
 
 > 前端转 Python / Agent 开发岗的高频基础题：语言特性、对象模型、闭包与装饰器、生成器、GIL、内存管理、常见陷阱与手写题。
 
+## Python标准库有哪些？
+
+常用标准库有不少，按使用场景列在下面，并优先标出你在后端和 Agent 项目里最可能用到的模块：
+
+## 一、语言基础与数据结构
+
+| 模块 | 用途 |
+| --- | --- |
+| `typing` | 类型注解，如 `TypedDict`、`Optional`、`Protocol`、`Literal` |
+| `dataclasses` | 自动生成 `__init__`、`__repr__`、`__eq__` 等方法的轻量数据类 |
+| `enum` | 枚举，用来表示状态码和任务类型 |
+| `collections` | `Counter` 计数、`defaultdict` 带默认值、`deque` 双端队列、`namedtuple` |
+| `itertools` / `functools` | 迭代器组合；`lru_cache` 缓存、`partial` 固定参数、`wraps` 装饰器 |
+| `heapq` / `bisect` | 堆；在有序列表中二分查找 |
+| `contextlib` | `with` 上下文管理器（`@contextmanager`、`suppress`） |
+| `copy` / `abc` / `inspect` | 深浅拷贝、抽象基类；`inspect` 查看函数签名 |
+
+## 二、文本、正则与数据格式
+
+| 模块 | 用途 |
+| --- | --- |
+| `re` | 正则表达式 |
+| `json` | JSON 序列化与反序列化 |
+| `sqlite3` | 内置轻量数据库 |
+| `csv` / `tomllib` / `configparser` | CSV、TOML（3.11+ 只读）、INI 配置 |
+| `base64` / `hashlib` / `hmac` / `secrets` | 编码、哈希、签名、安全随机数 |
+| `html` / `xml.etree.ElementTree` | HTML 转义；XML 解析 |
+
+## 三、时间、数值与随机
+
+| 模块 | 用途 |
+| --- | --- |
+| `datetime` / `time` / `zoneinfo` | 日期时间；时区（3.9+） |
+| `decimal` / `fractions` | 精确小数（金额必用）；分数 |
+| `math` / `statistics` / `random` | 数学函数；统计；随机数 |
+
+## 四、文件、路径与系统
+
+| 模块 | 用途 |
+| --- | --- |
+| `pathlib` / `os` / `sys` | 路径操作；环境变量、进程信息、解释器相关 |
+| `shutil` / `tempfile` / `glob` | 复制、移动、删除文件；临时文件；通配查找 |
+| `zipfile` / `tarfile` / `gzip` | 压缩包读写 |
+| `subprocess` | 启动子进程、执行命令 |
+| `argparse` | 命令行参数解析 |
+| `logging` | 日志（工程里别再用 `print` 打日志） |
+| `platform` / `getpass` / `uuid` | 系统信息；密码输入；UUID 主键 |
+
+## 五、并发、异步与网络
+
+| 模块 | 用途 |
+| --- | --- |
+| `asyncio` | 异步事件循环、协程调度 |
+| `threading` / `multiprocessing` | 多线程、多进程 |
+| `concurrent.futures` | 线程池、进程池（`ThreadPoolExecutor`、`ProcessPoolExecutor`） |
+| `queue` / `contextvars` | 线程安全队列；协程上下文变量 |
+| `socket` / `ssl` | 底层网络；TLS |
+| `urllib.parse` / `urllib.request` / `http.client` | URL 编解码、简易 HTTP 请求 |
+| `http.server` | 临时起一个本地服务调试，别用于生产 |
+
+## 六、调试与测试
+
+| 模块 | 用途 |
+| --- | --- |
+| `unittest` / `unittest.mock` | 单元测试；mock 打桩 |
+| `traceback` / `pprint` / `timeit` / `pdb` | 打印异常栈；美化输出；测耗时；断点调试 |
+| `warnings` | 控制警告，如把弃用提醒暴露出来 |
+
+## 放到你的项目里，最常打交道的十几个
+
+`typing`、`dataclasses`、`enum`、`collections`、`pathlib`、`datetime`、`json`、`re`、`asyncio`、`concurrent.futures`、`contextlib`、`functools`、`logging`、`uuid`、`secrets`、`argparse`、`unittest.mock`。
+
+两个边界提醒：
+
+- 标准库里的 HTTP 客户端（`urllib.request`、`http.client`）比较底层，真实项目里一般用第三方 `httpx` 或 `requests`；Web 服务端用 FastAPI/uvicorn，标准库的 `http.server` 只适合临时调试。
+- 想知道某个模块算不算标准库，一行就能查：
+
+
+## 简述with方法打开处理文件帮我们做了什么？
+
+`with open(...)` 是一层语法糖，它保证**无论代码块里正常结束还是中途抛异常，文件一定会被关闭**。它替你做了两件事：进入时调用 `__enter__` 拿到文件对象，退出时调用 `__exit__` 确保 `close()`
+
+
+## Python里的深拷贝和浅拷贝的区别
+
+Python里有copy标准库，用它实现浅拷贝和深拷贝
+
+深拷贝
+```python
+import copy
+
+b = copy.deepcopy(a)
+b[0] = 111
+cast(list,b[1]).append(99)
+
+print(a)
+print(b)
+```
+
+浅拷贝
+```python
+import copy
+
+b = copy(a)
+b[0] = 111
+cast(list,b[1]).append(99)
+
+print(a)
+print(b)
+```
+
 ## Python 和 JavaScript 有什么区别？
 
 | 对比项 | Python | JavaScript |
