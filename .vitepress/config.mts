@@ -46,14 +46,20 @@ export default defineConfig({
           { text: "Web 与后端", link: "/Python Web 与后端" },
           { text: "Nginx", link: "/Nginx" },
           { text: "Docker", link: "/Docker" },
-          { text: "MySQL", link: "/MySQL" },
-          { text: "PostgreSQL", link: "/PostgreSQL" },
+          {
+            text: "数据库",
+            collapsed: false,
+            items: [
+              { text: "MySQL", link: "/MySQL" },
+              { text: "PostgreSQL", link: "/PostgreSQL" },
+              { text: "Redis", link: "/Redis" },
+            ],
+          },
           {
             text: "后端常用中间件",
             link: "/后端常用中间件",
             collapsed: false,
             items: [
-              { text: "Redis", link: "/Redis" },
               { text: "消息队列", link: "/消息队列" },
               { text: "Kafka", link: "/Kafka" },
               { text: "RabbitMQ", link: "/RabbitMQ" },
