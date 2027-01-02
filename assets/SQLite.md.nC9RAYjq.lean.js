@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as s,ae as o}from"./chunks/framework.kpJOSOk9.js";const k=JSON.parse('{"title":"SQLite","description":"","frontmatter":{},"headers":[],"relativePath":"SQLite.md","filePath":"SQLite.md"}'),l={name:"SQLite.md"};function d(a,i,n,c,r,h){return s(),t("div",null,i[0]||(i[0]=[o("",26)]))}const p=e(l,[["render",d]]);export{k as __pageData,p as default};
