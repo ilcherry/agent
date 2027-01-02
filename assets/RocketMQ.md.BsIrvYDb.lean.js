@@ -1,0 +1,1 @@
+import{_ as t,c as o,o as r,ae as a}from"./chunks/framework.kpJOSOk9.js";const k=JSON.parse('{"title":"RocketMQ","description":"","frontmatter":{},"headers":[],"relativePath":"RocketMQ.md","filePath":"RocketMQ.md"}'),l={name:"RocketMQ.md"};function i(s,e,d,n,c,u){return r(),o("div",null,e[0]||(e[0]=[a("",23)]))}const h=t(l,[["render",i]]);export{k as __pageData,h as default};

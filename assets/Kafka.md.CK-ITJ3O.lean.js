@@ -1,0 +1,1 @@
+import{_ as o,c as a,o as l,ae as t}from"./chunks/framework.kpJOSOk9.js";const k=JSON.parse('{"title":"Kafka","description":"","frontmatter":{},"headers":[],"relativePath":"Kafka.md","filePath":"Kafka.md"}'),i={name:"Kafka.md"};function r(n,e,c,s,d,g){return l(),a("div",null,e[0]||(e[0]=[t("",23)]))}const u=o(i,[["render",r]]);export{k as __pageData,u as default};

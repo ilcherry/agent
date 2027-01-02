@@ -1,0 +1,1 @@
+import{_ as l,c as i,o as n,ae as o}from"./chunks/framework.kpJOSOk9.js";const c=JSON.parse('{"title":"API 网关","description":"","frontmatter":{},"headers":[],"relativePath":"API 网关.md","filePath":"API 网关.md"}'),r={name:"API 网关.md"};function e(a,t,s,g,d,h){return n(),i("div",null,t[0]||(t[0]=[o("",21)]))}const P=l(r,[["render",e]]);export{c as __pageData,P as default};

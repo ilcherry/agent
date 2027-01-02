@@ -1,0 +1,1 @@
+import{_ as i,c as e,o,ae as t}from"./chunks/framework.kpJOSOk9.js";const g=JSON.parse('{"title":"对象存储（MinIO / S3）","description":"","frontmatter":{},"headers":[],"relativePath":"对象存储.md","filePath":"对象存储.md"}'),a={name:"对象存储.md"};function r(n,l,d,s,c,u){return o(),e("div",null,l[0]||(l[0]=[t("",20)]))}const p=i(a,[["render",r]]);export{g as __pageData,p as default};

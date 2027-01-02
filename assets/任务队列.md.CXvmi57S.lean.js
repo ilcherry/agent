@@ -1,0 +1,1 @@
+import{_ as i,c as e,o as a,ae as t}from"./chunks/framework.kpJOSOk9.js";const p=JSON.parse('{"title":"任务队列（Celery / ARQ / RQ）","description":"","frontmatter":{},"headers":[],"relativePath":"任务队列.md","filePath":"任务队列.md"}'),l={name:"任务队列.md"};function n(r,s,o,d,h,c){return a(),e("div",null,s[0]||(s[0]=[t("",23)]))}const g=i(l,[["render",n]]);export{p as __pageData,g as default};

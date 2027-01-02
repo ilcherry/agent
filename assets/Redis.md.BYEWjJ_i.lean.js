@@ -1,0 +1,1 @@
+import{_ as s,c as e,o as t,ae as a}from"./chunks/framework.kpJOSOk9.js";const p=JSON.parse('{"title":"Redis","description":"","frontmatter":{},"headers":[],"relativePath":"Redis.md","filePath":"Redis.md"}'),l={name:"Redis.md"};function d(n,i,o,r,h,c){return t(),e("div",null,i[0]||(i[0]=[a("",28)]))}const g=s(l,[["render",d]]);export{p as __pageData,g as default};

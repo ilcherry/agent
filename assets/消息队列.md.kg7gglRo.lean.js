@@ -1,0 +1,1 @@
+import{_ as a,c as e,o,ae as l}from"./chunks/framework.kpJOSOk9.js";const u=JSON.parse('{"title":"消息队列","description":"","frontmatter":{},"headers":[],"relativePath":"消息队列.md","filePath":"消息队列.md"}'),r={name:"消息队列.md"};function d(i,t,s,n,c,h){return o(),e("div",null,t[0]||(t[0]=[l("",32)]))}const b=a(r,[["render",d]]);export{u as __pageData,b as default};

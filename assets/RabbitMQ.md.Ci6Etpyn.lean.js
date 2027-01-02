@@ -1,0 +1,1 @@
+import{_ as e,c as a,o as r,ae as o}from"./chunks/framework.kpJOSOk9.js";const h=JSON.parse('{"title":"RabbitMQ","description":"","frontmatter":{},"headers":[],"relativePath":"RabbitMQ.md","filePath":"RabbitMQ.md"}'),i={name:"RabbitMQ.md"};function l(d,t,n,c,s,u){return r(),a("div",null,t[0]||(t[0]=[o("",24)]))}const g=e(i,[["render",l]]);export{h as __pageData,g as default};

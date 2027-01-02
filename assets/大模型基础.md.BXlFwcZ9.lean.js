@@ -1,1 +1,0 @@
-import{_ as o,c as e,o as a,ae as l}from"./chunks/framework.kpJOSOk9.js";const p=JSON.parse('{"title":"大模型基础","description":"","frontmatter":{},"headers":[],"relativePath":"大模型基础.md","filePath":"大模型基础.md"}'),n={name:"大模型基础.md"};function i(r,t,s,d,c,u){return a(),e("div",null,t[0]||(t[0]=[l("",61)]))}const g=o(n,[["render",i]]);export{p as __pageData,g as default};
