@@ -52,6 +52,7 @@ export default defineConfig({
             items: [
               { text: "MySQL", link: "/MySQL" },
               { text: "PostgreSQL", link: "/PostgreSQL" },
+              { text: "SQLite", link: "/SQLite" },
               { text: "Redis", link: "/Redis" },
             ],
           },
